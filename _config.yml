@@ -1,0 +1,6 @@
+title: "System Design Interview Questions: 50 Problems With Answer Outlines (2027 Edition)"
+description: "50 system design interview questions with structured answer outlines: URL shortener, rate limiter, news feed, chat, Uber, payments, YouTube, LLM serving, RAG. Framework, estimates cheat sheet, study plan and free resources."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
